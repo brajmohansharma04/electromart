@@ -1,0 +1,721 @@
+[
+  {
+    "id": "prod-phone-1",
+    "name": "Titan Phone 15 Pro Max – 256GB (Certified Refurbished)",
+    "slug": "titan-phone-15-pro-max-256gb-refurbished",
+    "brand": "TitanTech",
+    "category": "smartphones",
+    "description": "Pristine aerospace-grade titanium smartphone with 6.7-inch Super Retina XDR OLED display, ProMotion 120Hz, A17 Pro chip, and 5x telephoto optical zoom. Fully cleared our 30-point diagnostics with zero micro-abrasions.",
+    "price": 68999,
+    "originalPrice": 89999,
+    "discount": 23,
+    "images": [
+      "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.9,
+    "reviewCount": 88,
+    "productType": "used",
+    "condition": "Like New",
+    "batteryHealth": 94,
+    "purchaseYear": 2024,
+    "physicalCondition": "Flawless screen and chassis. 100% original OEM parts verified.",
+    "accessories": [
+      "Original Braided USB-C Cable",
+      "ElectroMart Eco Box"
+    ],
+    "knownDefects": "None. Tested zero dead pixels and functional Face ID.",
+    "inspectionStatus": "Passed 30-Point Check",
+    "stock": 5,
+    "isFeatured": true,
+    "isNewArrival": false,
+    "warranty": "6-Month ElectroMart Store Warranty",
+    "specifications": {
+      "Display": "6.7-inch Super Retina XDR OLED, 120Hz",
+      "Processor": "A17 Pro Hexa-Core Chip",
+      "Internal Storage": "256 GB NVMe",
+      "RAM": "8 GB LPDDR5",
+      "Main Camera": "48MP Main + 12MP Ultra-Wide + 12MP 5x Telephoto",
+      "Front Camera": "12MP TrueDepth with Autofocus",
+      "Battery Health": "94% Original Capacity",
+      "Charging": "USB-C 3.0 (up to 10Gbps), MagSafe Wireless",
+      "OS": "iOS 18 (Upgradable)",
+      "SIM": "Dual eSIM + Nano SIM"
+    }
+  },
+  {
+    "id": "prod-phone-2",
+    "name": "Apex Ultra 24 5G Flagship – 12GB/256GB (Brand New)",
+    "slug": "apex-ultra-24-5g-flagship-brand-new",
+    "brand": "ApexMobile",
+    "category": "smartphones",
+    "description": "Brand new cutting-edge flagship phone with built-in digital stylus, 200MP ultra-clear quad camera system, flat armor aluminum display frame, and 5000mAh battery with AI battery optimization.",
+    "price": 74999,
+    "originalPrice": 84999,
+    "discount": 12,
+    "images": [
+      "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.8,
+    "reviewCount": 45,
+    "productType": "new",
+    "condition": "Brand New",
+    "stock": 10,
+    "isFeatured": false,
+    "isNewArrival": true,
+    "warranty": "1 Year Manufacturer Brand Warranty",
+    "specifications": {
+      "Display": "6.8-inch Dynamic AMOLED 2X, 120Hz Adaptive",
+      "Processor": "Snapdragon 8 Gen 3 for Galaxy",
+      "Internal Storage": "256 GB UFS 4.0",
+      "RAM": "12 GB LPDDR5X",
+      "Main Camera": "200MP + 50MP Periscope + 12MP Ultra-Wide + 10MP Telephoto",
+      "Battery": "5,000 mAh with 45W Fast Charging",
+      "Build": "Corning Gorilla Armor Glass, Armor Aluminum",
+      "Water Resistance": "IP68 Dust & Water Resistant"
+    }
+  },
+  {
+    "id": "prod-phone-3",
+    "name": "PixelWave Neo 8 Pro – 128GB (Pre-Owned)",
+    "slug": "pixelwave-neo-8-pro-128gb-pre-owned",
+    "brand": "PixelWave",
+    "category": "smartphones",
+    "description": "Best-in-class computational photography smartphone featuring clean bloatware-free Android, dedicated telephoto lens, and advanced on-device AI photo unblur.",
+    "price": 36999,
+    "originalPrice": 55999,
+    "discount": 34,
+    "images": [
+      "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.7,
+    "reviewCount": 39,
+    "productType": "used",
+    "condition": "Excellent",
+    "batteryHealth": 90,
+    "purchaseYear": 2023,
+    "physicalCondition": "Minor invisible hairline on back frame. Screen is flawless.",
+    "accessories": [
+      "Fast Charging USB-C Cable",
+      "SIM Ejector Pin"
+    ],
+    "inspectionStatus": "30-Point Inspection Passed",
+    "stock": 6,
+    "isFeatured": false,
+    "isNewArrival": false,
+    "warranty": "6-Month ElectroMart Store Warranty",
+    "specifications": {
+      "Display": "6.7-inch OLED, 120Hz LTPO",
+      "Processor": "Tensor G3 with Titan M2 Security",
+      "Storage": "128 GB UFS 3.1",
+      "RAM": "12 GB",
+      "Camera": "50MP Wide + 48MP Ultrawide + 48MP 5x Telephoto",
+      "Battery Health": "90% Original Capacity"
+    }
+  },
+  {
+    "id": "prod-phone-4",
+    "name": "Apex Velocity Lite 5G – 8GB/128GB (Brand New)",
+    "slug": "apex-velocity-lite-5g-brand-new",
+    "brand": "ApexMobile",
+    "category": "smartphones",
+    "description": "Incredible value 5G daily-driver smartphone with 120Hz sAMOLED display, 50MP optical image stabilization camera, and massive 6000mAh two-day battery.",
+    "price": 18499,
+    "originalPrice": 22999,
+    "discount": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.6,
+    "reviewCount": 112,
+    "productType": "new",
+    "condition": "Brand New",
+    "stock": 25,
+    "isFeatured": false,
+    "isNewArrival": true,
+    "warranty": "1 Year Official Brand Warranty",
+    "specifications": {
+      "Display": "6.6-inch Super AMOLED 120Hz",
+      "Processor": "Exynos 1380 Octa-Core",
+      "Storage": "128 GB (Expandable up to 1TB)",
+      "RAM": "8 GB",
+      "Battery": "6000 mAh"
+    }
+  },
+  {
+    "id": "prod-laptop-1",
+    "name": "ZenithBook Air 15 Ultra – M3 16GB/512GB (Brand New)",
+    "slug": "zenithbook-air-15-ultra-m3",
+    "brand": "Zenith",
+    "category": "laptops",
+    "description": "Featherlight aluminum unibody ultrabook featuring a 15.3-inch Liquid Retina display, MagSafe charging, 6-speaker spatial audio system, and 18-hour battery longevity.",
+    "price": 84999,
+    "originalPrice": 99999,
+    "discount": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.9,
+    "reviewCount": 64,
+    "productType": "new",
+    "condition": "Brand New",
+    "stock": 12,
+    "isFeatured": true,
+    "isNewArrival": true,
+    "warranty": "1 Year Official Brand Warranty",
+    "specifications": {
+      "Display": "15.3-inch Liquid Retina 500 nits, True Tone",
+      "Processor": "Apple M3 8-Core CPU, 10-Core GPU",
+      "Memory": "16 GB Unified Memory",
+      "Storage": "512 GB High-Speed NVMe SSD",
+      "Battery Life": "Up to 18 Hours Video Playback",
+      "Keyboard": "Backlit Magic Keyboard with Touch ID",
+      "Weight": "1.51 kg",
+      "Ports": "2x Thunderbolt / USB 4, MagSafe 3, 3.5mm Jack"
+    }
+  },
+  {
+    "id": "prod-laptop-2",
+    "name": "NovaBook Pro 16 Creator Edition – RTX 4070 (Pre-Owned)",
+    "slug": "novabook-pro-16-creator-edition-pre-owned",
+    "brand": "NovaTech",
+    "category": "laptops",
+    "description": "Heavyweight performance workstation with Intel Core i9-13900H, dedicated NVIDIA RTX 4070 8GB GDDR6 graphics, 32GB DDR5 RAM, and color-calibrated 4K OLED HDR display.",
+    "price": 64999,
+    "originalPrice": 110000,
+    "discount": 41,
+    "images": [
+      "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.9,
+    "reviewCount": 37,
+    "productType": "used",
+    "condition": "Excellent",
+    "batteryHealth": 89,
+    "purchaseYear": 2023,
+    "physicalCondition": "Clean chassis with faint usage on wrist rest. Fresh thermal paste applied.",
+    "accessories": [
+      "Original 240W Fast Power Brick",
+      "ElectroMart Laptop Sleeve"
+    ],
+    "inspectionStatus": "Full Hardware Diagnostics Cleared",
+    "stock": 3,
+    "isFeatured": false,
+    "isNewArrival": true,
+    "warranty": "6-Month ElectroMart Store Warranty",
+    "specifications": {
+      "Display": "16.0-inch 4K OLED 120Hz 100% DCI-P3",
+      "Processor": "Intel Core i9-13900H 14 Cores / 20 Threads",
+      "GPU": "NVIDIA GeForce RTX 4070 (8GB GDDR6)",
+      "RAM": "32 GB DDR5 5200MHz",
+      "Storage": "1 TB PCIe Gen 4 SSD",
+      "Battery Health": "89% Cycle Count (48/1000)",
+      "Cooling": "Vapor Chamber Dual Fans"
+    }
+  },
+  {
+    "id": "prod-laptop-3",
+    "name": "AeroBook Slim 14 Carbon – Core i7 16GB/512GB (Refurbished)",
+    "slug": "aerobook-slim-14-carbon-i7-refurbished",
+    "brand": "Zenith",
+    "category": "laptops",
+    "description": "Military-spec carbon fiber business ultrabook. Lightweight at only 1.1kg with spill-resistant keyboard, rapid charging, and whisper-quiet operation.",
+    "price": 38999,
+    "originalPrice": 59999,
+    "discount": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.7,
+    "reviewCount": 51,
+    "productType": "used",
+    "condition": "Like New",
+    "batteryHealth": 93,
+    "purchaseYear": 2024,
+    "physicalCondition": "Zero scratches. Grade A certified cosmetic state.",
+    "accessories": [
+      "65W USB-C GaN Charger"
+    ],
+    "inspectionStatus": "Certified Refurbished",
+    "stock": 8,
+    "isFeatured": false,
+    "isNewArrival": false,
+    "warranty": "6-Month Store Warranty",
+    "specifications": {
+      "Display": "14-inch FHD+ IPS Anti-Glare 400 nits",
+      "Processor": "Intel Core i7-1265U vPro",
+      "RAM": "16 GB LPDDR5",
+      "Storage": "512 GB SSD",
+      "Weight": "1.12 kg",
+      "Security": "IR Webcam Windows Hello + Fingerprint"
+    }
+  },
+  {
+    "id": "prod-laptop-4",
+    "name": "PixelWave Horizon Book Go – Ryzen 5 8GB/256GB (Brand New)",
+    "slug": "pixelwave-horizon-book-go-ryzen-5",
+    "brand": "PixelWave",
+    "category": "laptops",
+    "description": "Sleek all-metal budget powerhouse for students and everyday remote work. Features AMD Ryzen 5 processor, backlit keyboard, and vibrant IPS display.",
+    "price": 32999,
+    "originalPrice": 42999,
+    "discount": 23,
+    "images": [
+      "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.5,
+    "reviewCount": 44,
+    "productType": "new",
+    "condition": "Brand New",
+    "stock": 15,
+    "isFeatured": false,
+    "isNewArrival": false,
+    "warranty": "1 Year Brand Warranty",
+    "specifications": {
+      "Display": "14-inch Full HD Micro-Edge",
+      "Processor": "AMD Ryzen 5 5500U Hexa-Core",
+      "RAM": "8 GB DDR4 (Upgradable)",
+      "Storage": "256 GB NVMe M.2 SSD",
+      "Battery": "Up to 9 hours"
+    }
+  },
+  {
+    "id": "prod-audio-1",
+    "name": "AuraSound Studio Wireless ANC Headphones (Brand New)",
+    "slug": "aurasound-studio-wireless-anc-headphones",
+    "brand": "AuraSound",
+    "category": "headphones",
+    "description": "Flagship over-ear headphones with custom 40mm beryllium drivers, active hybrid noise cancellation, dual transparency mode, and up to 45 hours playtime.",
+    "price": 8999,
+    "originalPrice": 12999,
+    "discount": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.8,
+    "reviewCount": 142,
+    "productType": "new",
+    "condition": "Brand New",
+    "stock": 18,
+    "isFeatured": true,
+    "isNewArrival": false,
+    "warranty": "1 Year Manufacturer Warranty",
+    "specifications": {
+      "Driver": "40mm Beryllium High-Resolution Drivers",
+      "Noise Cancellation": "Hybrid Active Noise Cancellation (-38dB)",
+      "Battery Life": "45 Hours (ANC OFF) / 32 Hours (ANC ON)",
+      "Connectivity": "Bluetooth 5.3 + 3.5mm Lossless Jack",
+      "Codec Support": "LDAC, AAC, SBC",
+      "Microphones": "6 Mics with AI Beamforming Noise Reduction"
+    }
+  },
+  {
+    "id": "prod-audio-2",
+    "name": "PulsePods Pro 2 True Wireless Earbuds (Brand New)",
+    "slug": "pulsepods-pro-2-true-wireless-earbuds",
+    "brand": "PulseTech",
+    "category": "headphones",
+    "description": "Lossless spatial audio earbuds with adaptive noise reduction, touch volume swipe controls, IP54 dust/water resistance, and MagSafe wireless charging case.",
+    "price": 5499,
+    "originalPrice": 7999,
+    "discount": 31,
+    "images": [
+      "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.7,
+    "reviewCount": 210,
+    "productType": "new",
+    "condition": "Brand New",
+    "stock": 25,
+    "isFeatured": true,
+    "isNewArrival": true,
+    "warranty": "1 Year Brand Warranty",
+    "specifications": {
+      "Audio Technology": "Adaptive EQ, Personalized Spatial Audio",
+      "Playtime": "6 Hours per charge, 30 Hours with Case",
+      "Charging": "USB-C, Qi Wireless, MagSafe",
+      "Sensors": "Skin-detect sensor, Touch controls"
+    }
+  },
+  {
+    "id": "prod-audio-3",
+    "name": "AuraSound QuietComfort Ultra (Pre-Owned)",
+    "slug": "aurasound-quietcomfort-ultra-pre-owned",
+    "brand": "AuraSound",
+    "category": "headphones",
+    "description": "Industry-leading noise cancelling over-ear headphones with plush protein leather earcups, immersive audio modes, and multipoint Bluetooth pairing.",
+    "price": 14999,
+    "originalPrice": 24999,
+    "discount": 40,
+    "images": [
+      "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.8,
+    "reviewCount": 67,
+    "productType": "used",
+    "condition": "Like New",
+    "batteryHealth": 95,
+    "purchaseYear": 2024,
+    "physicalCondition": "Pristine condition. Fresh sanitization & ear pad inspection.",
+    "accessories": [
+      "Hard Travel Case",
+      "Audio Cable",
+      "Airplane Adapter"
+    ],
+    "inspectionStatus": "Acoustics & Battery Cleared",
+    "stock": 5,
+    "isFeatured": false,
+    "isNewArrival": false,
+    "warranty": "6-Month ElectroMart Store Warranty",
+    "specifications": {
+      "Noise Cancellation": "Custom ANC with Aware Mode",
+      "Battery": "Up to 24 Hours on single charge",
+      "Weight": "250 grams"
+    }
+  },
+  {
+    "id": "prod-audio-4",
+    "name": "HyperSonic Boom 360 Bluetooth Speaker (Brand New)",
+    "slug": "hypersonic-boom-360-bluetooth-speaker",
+    "brand": "AuraSound",
+    "category": "headphones",
+    "description": "Omnidirectional 360-degree deep bass portable speaker with IP67 water/dust proofing, party sync, and 24-hour internal power bank function.",
+    "price": 4999,
+    "originalPrice": 6999,
+    "discount": 28,
+    "images": [
+      "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.6,
+    "reviewCount": 110,
+    "productType": "new",
+    "condition": "Brand New",
+    "stock": 22,
+    "isFeatured": false,
+    "isNewArrival": true,
+    "warranty": "1 Year Official Warranty",
+    "specifications": {
+      "Power Output": "30W RMS Dual Drivers + Passive Radiators",
+      "Battery": "5200 mAh (Up to 24h playback)",
+      "Durability": "IP67 Submersible Waterproof"
+    }
+  },
+  {
+    "id": "prod-watch-1",
+    "name": "ChronoFit Apex GPS Smartwatch (Pre-Owned)",
+    "slug": "chronofit-apex-gps-smartwatch-pre-owned",
+    "brand": "ChronoFit",
+    "category": "smart-watches",
+    "description": "Rugged sapphire glass adventure smartwatch with dual-band GPS, offline topographical maps, heart rate monitoring, pulse oximeter, and 14-day battery life.",
+    "price": 11499,
+    "originalPrice": 18999,
+    "discount": 39,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.6,
+    "reviewCount": 93,
+    "productType": "used",
+    "condition": "Excellent",
+    "batteryHealth": 91,
+    "purchaseYear": 2024,
+    "physicalCondition": "Minor micro-scuffs on titanium bezel; sapphire crystal glass is completely scratch-free.",
+    "accessories": [
+      "Magnetic Charging Puck",
+      "Silicone Band"
+    ],
+    "inspectionStatus": "Water-seal & Battery Verified",
+    "stock": 7,
+    "isFeatured": true,
+    "isNewArrival": false,
+    "warranty": "6-Month ElectroMart Store Warranty",
+    "specifications": {
+      "Display": "1.4-inch AMOLED Always-On Display (1000 nits)",
+      "Battery Life": "Up to 14 days in smartwatch mode",
+      "Water Rating": "10 ATM (100 meters)",
+      "Sensors": "Optical HR, SpO2, Barometric Altimeter, Compass",
+      "GPS": "Multi-band GNSS with SatIQ"
+    }
+  },
+  {
+    "id": "prod-watch-2",
+    "name": "Titan Watch Ultra 2 – 49mm Cellular (Refurbished)",
+    "slug": "titan-watch-ultra-2-refurbished",
+    "brand": "TitanTech",
+    "category": "smart-watches",
+    "description": "The ultimate sports watch with aerospace titanium casing, precision dual-frequency GPS, Action button, 3000-nit display, and certified 100m water resistance.",
+    "price": 49999,
+    "originalPrice": 79999,
+    "discount": 37,
+    "images": [
+      "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.9,
+    "reviewCount": 42,
+    "productType": "used",
+    "condition": "Like New",
+    "batteryHealth": 96,
+    "purchaseYear": 2024,
+    "physicalCondition": "Zero signs of wear. Like brand new.",
+    "accessories": [
+      "Braided Fast Charger",
+      "Alpine Loop Band"
+    ],
+    "inspectionStatus": "Depth Gauge & Pressure Tested",
+    "stock": 4,
+    "isFeatured": false,
+    "isNewArrival": true,
+    "warranty": "6-Month Store Warranty",
+    "specifications": {
+      "Case Size": "49mm Titanium",
+      "Display": "3000 nits Sapphire OLED",
+      "Battery Health": "96% Original Capacity",
+      "Cellular": "LTE & UMTS Dual Band"
+    }
+  },
+  {
+    "id": "prod-watch-3",
+    "name": "PulseFit Active 5 AMOLED Smartwatch (Brand New)",
+    "slug": "pulsefit-active-5-amoled-brand-new",
+    "brand": "PulseTech",
+    "category": "smart-watches",
+    "description": "Sleek and featherlight aluminum smartwatch with 1.75-inch curved AMOLED display, Bluetooth calling, 120+ workout modes, and 10-day battery life.",
+    "price": 3499,
+    "originalPrice": 5999,
+    "discount": 41,
+    "images": [
+      "https://images.unsplash.com/photo-1544117519-31a4b719223d?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.5,
+    "reviewCount": 78,
+    "productType": "new",
+    "condition": "Brand New",
+    "stock": 20,
+    "isFeatured": false,
+    "isNewArrival": false,
+    "warranty": "1 Year Brand Warranty",
+    "specifications": {
+      "Display": "1.75-inch AMOLED, 60Hz",
+      "Battery": "Up to 10 days",
+      "Water Resistance": "5 ATM",
+      "Health Tracking": "24/7 Heart Rate, SpO2, Sleep Stages"
+    }
+  },
+  {
+    "id": "prod-game-1",
+    "name": "Vortex Claw Pro Wireless Gaming Mouse (Brand New)",
+    "slug": "vortex-claw-pro-wireless-gaming-mouse",
+    "brand": "VortexGear",
+    "category": "gaming-accessories",
+    "description": "58-gram ultra-lightweight esports gaming mouse with 30,000 DPI optical sensor, Gen-3 optical switches rated for 90M clicks, and 90-hour battery.",
+    "price": 3299,
+    "originalPrice": 4999,
+    "discount": 34,
+    "images": [
+      "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.8,
+    "reviewCount": 76,
+    "productType": "new",
+    "condition": "Brand New",
+    "stock": 14,
+    "isFeatured": true,
+    "isNewArrival": true,
+    "warranty": "2 Year Brand Warranty",
+    "specifications": {
+      "Sensor": "Focus Pro 30K Optical Sensor",
+      "DPI": "Up to 30,000 DPI",
+      "Weight": "58 grams (Ultra-light)",
+      "Battery Life": "Up to 90 Hours Continuous",
+      "Switches": "Optical Mouse Switches Gen-3"
+    }
+  },
+  {
+    "id": "prod-game-2",
+    "name": "AeroGlide Mechanical RGB Keyboard (Brand New)",
+    "slug": "aeroglide-mechanical-rgb-keyboard",
+    "brand": "VortexGear",
+    "category": "gaming-accessories",
+    "description": "75% compact hot-swappable mechanical keyboard with CNC aluminum top plate, factory pre-lubed linear switches, sound-dampening foam, and per-key RGB backlighting.",
+    "price": 4499,
+    "originalPrice": 6499,
+    "discount": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.8,
+    "reviewCount": 84,
+    "productType": "new",
+    "condition": "Brand New",
+    "stock": 16,
+    "isFeatured": false,
+    "isNewArrival": true,
+    "warranty": "1 Year Warranty",
+    "specifications": {
+      "Layout": "75% Compact Layout (82 Keys)",
+      "Switches": "Pre-lubed Red Linear Switches (Hot-swappable)",
+      "Keycaps": "Double-shot PBT Keycaps",
+      "Connectivity": "Tri-Mode (Bluetooth 5.1 / 2.4GHz / USB-C)"
+    }
+  },
+  {
+    "id": "prod-game-3",
+    "name": "Vortex Strike Pro Wireless Gamepad (Brand New)",
+    "slug": "vortex-strike-pro-wireless-gamepad",
+    "brand": "VortexGear",
+    "category": "gaming-accessories",
+    "description": "Multi-platform wireless gamepad with Hall Effect anti-drift magnetic joysticks, mechanical tactile d-pad, and hair-trigger locks for PC, iOS, and Android.",
+    "price": 2799,
+    "originalPrice": 3999,
+    "discount": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1600080972464-8e5f35f63d08?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.7,
+    "reviewCount": 95,
+    "productType": "new",
+    "condition": "Brand New",
+    "stock": 20,
+    "isFeatured": false,
+    "isNewArrival": false,
+    "warranty": "1 Year Warranty",
+    "specifications": {
+      "Sticks": "Hall Effect Magnetic Joysticks (Zero Drift)",
+      "Compatibility": "PC Windows 10/11, Steam, iOS, Android",
+      "Battery": "1000 mAh Rechargeable (15h gameplay)"
+    }
+  },
+  {
+    "id": "prod-acc-1",
+    "name": "VoltMaster 100W GaN 4-Port Fast Wall Charger (Brand New)",
+    "slug": "voltmaster-100w-gan-4-port-fast-charger",
+    "brand": "VoltMaster",
+    "category": "computer-accessories",
+    "description": "Compact gallium nitride fast charger with 3x USB-C and 1x USB-A ports. Powers laptops, tablets, and phones simultaneously with temperature monitoring.",
+    "price": 2499,
+    "originalPrice": 3999,
+    "discount": 37,
+    "images": [
+      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1609592807664-428616c878d6?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.9,
+    "reviewCount": 318,
+    "productType": "new",
+    "condition": "Brand New",
+    "stock": 40,
+    "isFeatured": true,
+    "isNewArrival": false,
+    "warranty": "18 Months Warranty",
+    "specifications": {
+      "Technology": "Gallium Nitride (GaN III)",
+      "Total Wattage": "100W Max Output",
+      "Ports": "3x USB-C (Power Delivery 3.0), 1x USB-A (QC 4.0)",
+      "Protections": "Overvoltage, Overheating, Short-circuit Protection"
+    }
+  },
+  {
+    "id": "prod-acc-2",
+    "name": "PowerVault 25,000mAh 140W Laptop Power Bank (Brand New)",
+    "slug": "powervault-25000mah-laptop-power-bank",
+    "brand": "VoltMaster",
+    "category": "computer-accessories",
+    "description": "Heavy-duty airline-approved portable charger with 140W two-way fast charging, smart digital TFT status screen showing real-time wattage, and 3 outputs.",
+    "price": 3999,
+    "originalPrice": 5999,
+    "discount": 33,
+    "images": [
+      "https://images.unsplash.com/photo-1609592807664-428616c878d6?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.8,
+    "reviewCount": 165,
+    "productType": "new",
+    "condition": "Brand New",
+    "stock": 30,
+    "isFeatured": false,
+    "isNewArrival": true,
+    "warranty": "1 Year Brand Warranty",
+    "specifications": {
+      "Capacity": "25,000 mAh (90Wh - Airline Approved)",
+      "Max Output": "140W Power Delivery 3.1",
+      "Display": "TFT Smart Color Display Screen",
+      "Weight": "540 grams"
+    }
+  },
+  {
+    "id": "prod-acc-3",
+    "name": "TitanArmor Braided USB-C to USB-C 240W Cable (2-Pack)",
+    "slug": "titanarmor-braided-usb-c-cable-2pack",
+    "brand": "VoltMaster",
+    "category": "computer-accessories",
+    "description": "Military-grade ballistic nylon braided cable supporting 240W Power Delivery and 480Mbps data transfer. Tested for 35,000+ bends.",
+    "price": 799,
+    "originalPrice": 1299,
+    "discount": 38,
+    "images": [
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.8,
+    "reviewCount": 215,
+    "productType": "new",
+    "condition": "Brand New",
+    "stock": 50,
+    "isFeatured": false,
+    "isNewArrival": false,
+    "warranty": "Lifetime Warranty",
+    "specifications": {
+      "Length": "2 meters (6.6 ft) per cable",
+      "Power Rating": "Up to 240W (48V/5A)",
+      "Material": "Kevlar reinforced braided nylon with aluminum housing"
+    }
+  },
+  {
+    "id": "prod-acc-4",
+    "name": "PixelWave Pad 11-inch Tablet (Like New)",
+    "slug": "pixelwave-pad-11-inch-tablet-like-new",
+    "brand": "PixelWave",
+    "category": "smartphones",
+    "description": "Stunning 120Hz ProMotion display tablet with active magnetic stylus support, quad speakers, and pristine cosmetic condition with original box.",
+    "price": 27999,
+    "originalPrice": 42999,
+    "discount": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=800&q=80"
+    ],
+    "rating": 4.7,
+    "reviewCount": 52,
+    "productType": "used",
+    "condition": "Like New",
+    "batteryHealth": 96,
+    "purchaseYear": 2024,
+    "physicalCondition": "Grade A+ condition with no marks or dead pixels.",
+    "accessories": [
+      "Fast Charger",
+      "Stylus Pen",
+      "Original Box"
+    ],
+    "inspectionStatus": "Screen & Digitizer Verified",
+    "stock": 4,
+    "isFeatured": true,
+    "isNewArrival": false,
+    "warranty": "6-Month ElectroMart Store Warranty",
+    "specifications": {
+      "Display": "11-inch IPS 2560x1600, 120Hz",
+      "Processor": "Snapdragon 870 Octa-Core",
+      "RAM": "8 GB",
+      "Storage": "128 GB UFS 3.1",
+      "Audio": "Dolby Atmos Quad Stereo Speakers",
+      "Battery": "8600 mAh with 33W Fast Charging"
+    }
+  }
+]

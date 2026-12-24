@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cat-smartphones",
+    "name": "Smartphones",
+    "slug": "smartphones",
+    "description": "Flagship & budget smartphones with verified battery health and pristine displays.",
+    "itemCount": 48,
+    "icon": "smartphones",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "cat-laptops",
+    "name": "Laptops",
+    "slug": "laptops",
+    "description": "High-performance laptops for productivity, development, and high-tier multitasking.",
+    "itemCount": 36,
+    "icon": "laptops",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "cat-headphones",
+    "name": "Headphones & Audio",
+    "slug": "headphones",
+    "description": "Active noise-cancelling headphones, wireless earbuds, and studio-grade sound systems.",
+    "itemCount": 62,
+    "icon": "headphones",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "cat-smartwatches",
+    "name": "Smartwatches",
+    "slug": "smart-watches",
+    "description": "Fitness trackers, GPS adventure smartwatches, and biometric health monitors.",
+    "itemCount": 29,
+    "icon": "smart-watches",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "cat-gaming",
+    "name": "Gaming Gear",
+    "slug": "gaming-accessories",
+    "description": "Pro gaming controllers, low-latency headsets, mechanical keyboards, and displays.",
+    "itemCount": 41,
+    "icon": "gaming-accessories",
+    "image": "https://images.unsplash.com/photo-1600080972464-8e5f35f63d08?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "cat-accessories",
+    "name": "Accessories & Power",
+    "slug": "computer-accessories",
+    "description": "Fast GaN chargers, durable braided data cables, and compact high-capacity power banks.",
+    "itemCount": 54,
+    "icon": "chargers",
+    "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=600&q=80"
+  }
+]
